@@ -5,6 +5,15 @@ import Image from 'next/image'
 
 const projects = [
   {
+    logo: '/logos/celux.png',
+    logoBg: '#000000',
+    tags: ['Rénovation', 'Canada'],
+    title: 'Celux Renovation',
+    desc: 'Site web professionnel pour une entreprise de rénovation résidentielle et commerciale basée au Canada. Portfolio des réalisations, devis en ligne et galerie de projets.',
+    tech: ['Next.js', 'Vercel', 'Tailwind CSS'],
+    url: 'https://www.celuxrenovation.ca/',
+  },
+  {
     logo: '/logos/njiahdaah.png',
     logoBg: '#ffffff',
     tags: ['Hôtellerie', 'Cameroun', 'Dschang'],
@@ -31,15 +40,7 @@ const projects = [
     tech: ['Next.js', 'Vercel', 'Facebook Ads'],
     url: 'https://www.nettoya.cam/',
   },
-  {
-    logo: '/logos/celux.png',
-    logoBg: '#000000',
-    tags: ['Rénovation', 'Canada'],
-    title: 'Celux Renovation',
-    desc: 'Site web professionnel pour une entreprise de rénovation résidentielle et commerciale basée au Canada. Portfolio des réalisations, devis en ligne et galerie de projets — la preuve de notre standard canadien.',
-    tech: ['Next.js', 'Vercel', 'Tailwind CSS'],
-    url: 'https://www.celuxrenovation.ca/',
-  },
+
 ]
 
 export default function PortfolioPage() {
@@ -52,7 +53,7 @@ export default function PortfolioPage() {
           Nos <span style={{ color: '#60a5fa' }}>réalisations</span>
         </h1>
         <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '520px', margin: '0 auto' }}>
-          Chaque projet est une histoire de confiance bâtie et de croissance accompagnée.
+          Des projets au Canada comme au Cameroun, avec le même standard de qualité. Chaque projet est une histoire de confiance bâtie et de croissance accompagnée.
         </p>
       </section>
 

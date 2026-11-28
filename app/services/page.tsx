@@ -9,7 +9,7 @@ const services = [
     subtitle: 'Lancez vite, testez vite',
     desc: 'Une page unique, percutante et optimisée pour la conversion. Idéale pour lancer une offre promotionnelle, valider une idée business ou promouvoir un événement. Livraison en 5-7 jours.',
     features: ['1 page optimisée', 'Formulaire de capture', 'Compatible mobile', 'Bouton WhatsApp', 'Livraison en 5-7 jours'],
-    price: '200 $US · 120 000 FCFA',
+    price: '286 $CAD',
     period: 'Forfait unique',
     cta: 'Commander',
   },
@@ -19,7 +19,7 @@ const services = [
     subtitle: 'Notre service phare',
     desc: 'Un site web professionnel conçu sur mesure pour votre activité. Design moderne, expérience utilisateur optimisée, compatible mobile et bien positionné sur Google. Nous gérons tout : design, développement, mise en ligne.',
     features: ['Design sur mesure', 'Compatible mobile', 'SEO de base', 'Formulaire de contact', 'Google Analytics', 'Livraison en 2-3 semaines'],
-    price: '250 $US · 150 000 FCFA',
+    price: '357 $CAD',
     period: 'Forfait unique',
     cta: 'Demander un devis',
   },
@@ -29,7 +29,7 @@ const services = [
     subtitle: 'Votre commercial 24 h/24',
     desc: 'Votre site prend vos réservations et vos devis sur WhatsApp, 24 h/24, grâce à un assistant IA entraîné sur vos prix, vos services et vos horaires. Il répond, qualifie et vous transmet les demandes. Livraison en 7-10 jours.',
     features: ['Site vitrine complet', 'Chatbot WhatsApp IA 24 h/24', 'Réservations et devis en ligne', 'Google Business', 'Formation incluse', 'Livraison en 7-10 jours'],
-    price: '584 $US · 350 000 FCFA',
+    price: '833 $CAD',
     period: 'Forfait unique',
     cta: 'Demander un devis',
   },
@@ -39,7 +39,7 @@ const services = [
     subtitle: 'Modernisez votre image',
     desc: 'Votre site web date un peu et ne reflète plus votre professionnalisme ? Nous le refondons complètement tout en préservant votre contenu existant et votre référencement acquis.',
     features: ['Audit complet', 'Migration de contenu', 'Nouveau design', 'Performance améliorée', 'Livraison en 2 semaines'],
-    price: '417 $US · 250 000 FCFA',
+    price: '595 $CAD',
     period: 'Forfait unique',
     cta: 'Demander un devis',
   },
@@ -49,7 +49,7 @@ const services = [
     subtitle: 'Package tout-en-un',
     desc: 'Le package idéal pour les entrepreneurs qui démarrent ou qui veulent tout centraliser. Site web + fiche Google Business optimisée + configuration des pages réseaux sociaux. Une image cohérente partout. Forfait unique.',
     features: ['Site web complet', 'Google Business', 'Facebook / Instagram', 'Cohérence visuelle', 'Formation incluse'],
-    price: '834 $US · 500 000 FCFA',
+    price: '1 190 $CAD',
     period: 'Forfait unique',
     cta: 'Demander un devis',
   },
@@ -59,7 +59,7 @@ const services = [
     subtitle: "Tranquillité d'esprit",
     desc: 'Votre site a besoin d\'attention continue pour rester performant et sécurisé. Nous prenons en charge les mises à jour, la sécurité, les sauvegardes et les petites modifications mensuelles.',
     features: ['Mises à jour régulières', 'Sauvegardes hebdo', 'Surveillance sécurité', '2h de modifications/mois', 'Rapport mensuel'],
-    price: '42 $US · 25 000 FCFA',
+    price: '60 $CAD',
     period: 'Par mois',
     cta: "S'abonner",
   },
@@ -69,7 +69,7 @@ const services = [
     subtitle: 'Avec chatbot IA et contenu SEO',
     desc: 'Tout le forfait Essentiel, plus un chatbot WhatsApp IA actif et 2 articles SEO par mois pour attirer de nouveaux clients sur Google.',
     features: ['Tout le forfait Essentiel', 'Chatbot WhatsApp IA actif', '2 articles SEO par mois', 'Support prioritaire', 'Rapport mensuel'],
-    price: '83 $US · 50 000 FCFA',
+    price: '119 $CAD',
     period: 'Par mois',
     cta: "S'abonner",
   },
@@ -85,7 +85,7 @@ export default function ServicesPage() {
           Des solutions pour chaque <span style={{ color: '#60a5fa' }}>étape</span>
         </h1>
         <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto' }}>
-          Que vous partiez de zéro ou souhaitiez améliorer ce qui existe, nous avons la solution adaptée à votre réalité et votre budget. Prix affichés en $US et en FCFA — taux de référence du 28 nov. 2026 : 1 $US = 599,25 FCFA. Paiement par Mobile Money : 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
+          Que vous partiez de zéro ou souhaitiez améliorer ce qui existe, nous avons la solution adaptée à votre réalité et à votre budget, au Canada comme en Afrique francophone. Prix affichés en dollars canadiens ($CAD). Paiement : virement Interac ou bancaire au Canada, Mobile Money en Afrique — 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
         </p>
       </section>
 

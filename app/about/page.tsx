@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'À propos — EvolveD',
-  description: 'EvolveD est une agence digitale basée à Montréal avec une expertise pour l\'Afrique francophone. Notre mission : bâtir confiance et croissance.',
+  description: 'EvolveD est une agence digitale basée à Montréal qui sert les PME du Canada et d\'Afrique francophone. Notre mission : bâtir confiance et croissance.',
 }
 
 const values = [
@@ -25,7 +25,7 @@ export default function AboutPage() {
               Une agence née de la conviction que la technologie transforme les destins
             </h1>
             <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.8, marginBottom: '16px' }}>
-              EvolveD est une agence digitale basée à Montréal, fondée avec une mission claire : aider les entrepreneurs et les PME — d'abord au Cameroun et en Afrique francophone — à bâtir une présence en ligne qui inspire confiance et génère de la croissance.
+              EvolveD est une agence digitale basée à Montréal, fondée avec une mission claire : aider les entrepreneurs et les PME — au Canada comme au Cameroun et en Afrique francophone — à bâtir une présence en ligne qui inspire confiance et génère de la croissance.
             </p>
             <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.8, marginBottom: '16px' }}>
               Nous croyons que chaque entreprise, qu'elle soit à Montréal ou à Douala, mérite des outils digitaux professionnels qui la positionnent à sa juste valeur sur le marché.
@@ -46,7 +46,7 @@ export default function AboutPage() {
             <div style={{ marginTop: '32px', paddingTop: '24px', borderTop: '1px solid rgba(255,255,255,0.07)' }}>
               <p style={{ fontSize: '13px', color: 'var(--gray)', marginBottom: '8px' }}>Basés à</p>
               <p style={{ fontSize: '16px', fontWeight: 700 }}>🇨🇦 Montréal, Canada</p>
-              <p style={{ fontSize: '13px', color: 'var(--gray)', marginTop: '4px' }}>Avec une expertise pour l'Afrique francophone</p>
+              <p style={{ fontSize: '13px', color: 'var(--gray)', marginTop: '4px' }}>Au service des PME du Canada et d'Afrique francophone</p>
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginTop: '24px' }}>

@@ -13,7 +13,7 @@ export default function Footer() {
             Evolve<span style={{ color: 'var(--orange)' }}>D</span>
           </Link>
           <p style={{ fontSize: '13px', color: 'var(--gray)', lineHeight: 1.7 }}>
-            Agence digitale pour les PME de services au Cameroun et en Afrique francophone, basée à Montréal. Sites qui prennent vos réservations et vos devis sur WhatsApp, 24 h/24.
+            Agence digitale pour les PME du Canada et d'Afrique francophone, basée à Montréal. Sites qui prennent vos réservations et vos devis sur WhatsApp, 24 h/24.
           </p>
           <p style={{ fontSize: '13px', marginTop: '12px' }}>
             <a href="https://wa.me/15147545622" target="_blank" rel="noopener noreferrer" style={{ color: '#60a5fa', fontWeight: 700, textDecoration: 'none' }}>WhatsApp : +1 514 754-5622</a>

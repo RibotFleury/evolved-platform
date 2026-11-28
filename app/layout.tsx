@@ -15,12 +15,12 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: 'EvolveD — Build trust. Drive growth.',
-  description: 'Agence digitale pour les PME de services au Cameroun et en Afrique francophone — Douala, Yaoundé, Bafoussam. Des sites qui prennent vos réservations et vos devis sur WhatsApp, 24 h/24, livrés en 7 jours. Prix en $US et en FCFA, paiement Mobile Money.',
-  keywords: ['agence digitale', 'création site web', 'Cameroun', 'Afrique francophone', 'Douala', 'Yaoundé', 'PME', 'WhatsApp', 'chatbot IA', 'Next.js', 'web design'],
+  description: 'Agence digitale pour les PME du Canada et d\'Afrique francophone — Montréal, Laval, Douala, Yaoundé, Bafoussam. Des sites qui prennent vos réservations et vos devis sur WhatsApp, 24 h/24, livrés en 7 jours. Prix en dollars canadiens.',
+  keywords: ['agence digitale', 'création site web', 'Montréal', 'Canada', 'Québec', 'Laval', 'Cameroun', 'Afrique francophone', 'Douala', 'Yaoundé', 'PME', 'WhatsApp', 'chatbot IA', 'Next.js', 'web design'],
   authors: [{ name: 'EvolveD' }],
   openGraph: {
     title: 'EvolveD — Votre site prend vos réservations et vos devis sur WhatsApp, 24 h/24.',
-    description: 'Agence digitale pour les PME de services au Cameroun et en Afrique francophone. Sites livrés en 7 jours, prix en $US et en FCFA.',
+    description: 'Agence digitale pour les PME du Canada et d\'Afrique francophone. Sites livrés en 7 jours, prix en dollars canadiens.',
     type: 'website',
   },
 }

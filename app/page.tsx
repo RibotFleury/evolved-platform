@@ -4,12 +4,12 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 const services = [
-  { icon: '⚡', title: 'Landing page rapide', desc: "Une page percutante livrée en 5-7 jours pour lancer une offre, valider une idée ou promouvoir un événement.", price: '200 $US · 120 000 FCFA' },
-  { icon: '🌐', title: 'Démarrage — Site vitrine', desc: "Un site professionnel, rapide et optimisé qui reflète votre identité et convertit vos visiteurs en clients.", price: '250 $US · 150 000 FCFA' },
-  { icon: '💬', title: 'Croissance — Site + chatbot WhatsApp IA', desc: "Votre site prend vos réservations et vos devis sur WhatsApp, 24 h/24, grâce à un assistant IA entraîné sur vos prix et vos services. Livré en 7-10 jours.", price: '584 $US · 350 000 FCFA' },
-  { icon: '🔄', title: 'Refonte de site existant', desc: "Votre site actuel ne vous représente plus ? Nous le modernisons pour qu'il soit à la hauteur de votre ambition.", price: '417 $US · 250 000 FCFA' },
-  { icon: '📱', title: 'Présence en ligne complète', desc: "Site web + Google Business + réseaux sociaux configurés. Tout ce qu'il faut pour être trouvé et faire bonne impression. Forfait unique.", price: '834 $US · 500 000 FCFA' },
-  { icon: '🛡️', title: 'Maintenance mensuelle', desc: "Mises à jour, sécurité, sauvegardes et modifications mineures. Essentiel : 42 $US/mois · 25 000 FCFA/mois. Pro : 83 $US/mois · 50 000 FCFA/mois, avec chatbot IA et 2 articles SEO.", price: '42 $US/mois · 25 000 FCFA/mois' },
+  { icon: '⚡', title: 'Landing page rapide', desc: "Une page percutante livrée en 5-7 jours pour lancer une offre, valider une idée ou promouvoir un événement.", price: '286 $CAD' },
+  { icon: '🌐', title: 'Démarrage — Site vitrine', desc: "Un site professionnel, rapide et optimisé qui reflète votre identité et convertit vos visiteurs en clients.", price: '357 $CAD' },
+  { icon: '💬', title: 'Croissance — Site + chatbot WhatsApp IA', desc: "Votre site prend vos réservations et vos devis sur WhatsApp, 24 h/24, grâce à un assistant IA entraîné sur vos prix et vos services. Livré en 7-10 jours.", price: '833 $CAD' },
+  { icon: '🔄', title: 'Refonte de site existant', desc: "Votre site actuel ne vous représente plus ? Nous le modernisons pour qu'il soit à la hauteur de votre ambition.", price: '595 $CAD' },
+  { icon: '📱', title: 'Présence en ligne complète', desc: "Site web + Google Business + réseaux sociaux configurés. Tout ce qu'il faut pour être trouvé et faire bonne impression. Forfait unique.", price: '1 190 $CAD' },
+  { icon: '🛡️', title: 'Maintenance mensuelle', desc: "Mises à jour, sécurité, sauvegardes et modifications mineures. Essentiel : 60 $CAD/mois. Pro : 119 $CAD/mois, avec chatbot IA et 2 articles SEO.", price: '60 $CAD/mois' },
 ]
 
 const whyItems = [
@@ -20,10 +20,10 @@ const whyItems = [
 ]
 
 const portfolioPrev = [
+  { logo: '/logos/celux.png', logoBg: '#000000', tag: 'Rénovation · Canada', title: 'Celux Renovation', desc: 'Présence en ligne moderne pour une entreprise de rénovation basée au Canada.', url: 'https://www.celuxrenovation.ca/' },
   { logo: '/logos/njiahdaah.png', logoBg: '#ffffff', tag: 'Hôtellerie · Dschang', title: 'Njiah Daah Hotel', desc: 'Site vitrine pour un hôtel à Dschang, au Cameroun, avec galerie et formulaire de réservation.', url: 'https://njiahdaahhotel.com/' },
   { logo: '/logos/longcourrier.jpeg', logoBg: '#ffffff', tag: 'BTP & Immobilier', title: 'LongCourrier SARL', desc: 'Plateforme web pour une entreprise de construction, immobilier et gestion comptable à Bafoussam, Douala et Yaoundé.', url: 'https://www.lclongcourrier.com/' },
   { logo: '/logos/nettoya.svg', logoBg: '#0a1628', tag: 'Services · Douala', title: 'Nettoya', desc: 'Site web et stratégie digitale pour une startup de nettoyage professionnel à Douala.', url: 'https://www.nettoya.cam/' },
-  { logo: '/logos/celux.png', logoBg: '#000000', tag: 'Rénovation · Canada', title: 'Celux Renovation', desc: 'Présence en ligne moderne pour une entreprise de rénovation basée au Canada — la preuve de notre standard canadien.', url: 'https://www.celuxrenovation.ca/' },
 ]
 
 export default function HomePage() {
@@ -37,7 +37,7 @@ export default function HomePage() {
         <div style={{ position: 'relative', zIndex: 2, maxWidth: '680px' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', maxWidth: '100%', background: 'rgba(20,93,161,0.15)', border: '1px solid rgba(20,93,161,0.4)', borderRadius: '100px', padding: '6px 16px', marginBottom: '28px', fontSize: '12px', fontWeight: 600, color: '#60a5fa', letterSpacing: '1px', textTransform: 'uppercase' }}>
             <span className="animate-pulse-dot" style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#60a5fa', display: 'inline-block' }} />
-            Agence digitale · Cameroun & Afrique francophone — basée à Montréal
+            Agence digitale · Canada & Afrique francophone — basée à Montréal
           </div>
 
           <h1 style={{ fontSize: 'clamp(32px,8vw,68px)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-2px', marginBottom: '20px' }}>
@@ -46,7 +46,7 @@ export default function HomePage() {
           </h1>
 
           <p style={{ fontSize: '17px', color: 'var(--gray)', lineHeight: 1.7, marginBottom: '36px', maxWidth: '520px', fontWeight: 400 }}>
-            EvolveD crée des sites web pour les PME de services au Cameroun — Douala, Yaoundé, Bafoussam — et en Afrique francophone : hôtellerie, BTP et immobilier, nettoyage, rénovation, restauration, écoles privées. Build trust. Drive growth.
+            EvolveD crée des sites web pour les PME du Canada — Montréal, Laval, Rive-Nord, Québec — et d'Afrique francophone — Douala, Yaoundé, Bafoussam : hôtellerie, BTP et immobilier, nettoyage, rénovation, restauration, écoles privées. Build trust. Drive growth.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
@@ -98,8 +98,7 @@ export default function HomePage() {
         <div style={{ textAlign: 'center', marginTop: '36px' }}>
           <Link href="/services" className="btn-primary">Voir tous les services →</Link>
           <p style={{ fontSize: '13px', color: 'var(--gray)', marginTop: '20px', lineHeight: 1.7 }}>
-            Prix affichés en $US et en FCFA. Paiement par Mobile Money : 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.<br />
-            Taux de référence du 28 nov. 2026 : 1 $US = 599,25 FCFA.
+            Prix affichés en dollars canadiens ($CAD). Paiement : virement Interac ou bancaire au Canada, Mobile Money en Afrique — 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
           </p>
         </div>
       </section>
@@ -113,10 +112,10 @@ export default function HomePage() {
               La confiance se <span style={{ color: 'var(--orange)' }}>construit</span>, la croissance se <span style={{ color: '#60a5fa' }}>mérite</span>
             </h2>
             <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.8 }}>
-              Nous ne créons pas juste des sites web. Nous construisons des outils de croissance adaptés à votre réalité, que vous soyez PME de services au Cameroun — Douala, Yaoundé, Bafoussam — ou entrepreneur de la diaspora africaine.
+              Nous ne créons pas juste des sites web. Nous construisons des outils de croissance adaptés à votre réalité, que vous soyez une PME au Canada — Montréal, Laval, Rive-Nord — ou au Cameroun — Douala, Yaoundé, Bafoussam — ou entrepreneur de la diaspora africaine.
             </p>
             <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.8, marginTop: '12px' }}>
-              Paiement par Mobile Money : 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
+              Paiement : virement Interac ou bancaire au Canada, Mobile Money en Afrique — 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
             </p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
