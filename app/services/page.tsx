@@ -75,24 +75,23 @@ const services = [
   },
 ]
 
-
 const aiServices = [
   {
     icon: '🤖',
     title: 'Chatbot WhatsApp IA',
-    subtitle: 'Vos clients répondus 24 h/24, 7 j/7',
-    desc: 'Un assistant IA qui répond à vos clients jour et nuit : il donne vos prix et vos horaires, et prend les rendez-vous. Vous ne manquez plus aucune demande, même quand vous dormez.',
-    features: ['Réponses 24 h/24, 7 j/7', 'Prix et horaires donnés aux clients', 'Prise de rendez-vous', 'Entraîné sur vos services'],
+    subtitle: 'Votre commercial 24 h/24',
+    desc: "Un assistant IA qui répond à vos clients 24 h/24 sur WhatsApp : il donne vos prix et vos horaires, prend les rendez-vous et transfère vers vous quand une question demande un humain. Entraîné sur vos prix, vos services et vos horaires.",
+    features: ['Réponses 24 h/24', 'Prix et horaires', 'Prise de rendez-vous', 'Transfert vers un humain', 'Entraîné sur vos services'],
     price: '499 $CAD',
-    period: '+ 69 $CAD/mois',
+    period: 'Forfait unique + 69 $CAD/mois',
     cta: 'Demander un devis',
   },
   {
     icon: '⚙️',
     title: 'Automatisation IA',
-    subtitle: 'Vos tâches répétitives, en pilote automatique',
-    desc: 'Devis, relances clients, emails et tri des messages automatisés. Vos tâches répétitives tournent seules, vous gagnez du temps chaque jour.',
-    features: ['Devis automatisés', 'Relances clients automatiques', 'Emails automatisés', 'Tri des messages'],
+    subtitle: 'Gagnez du temps chaque jour',
+    desc: "L'IA s'occupe de vos tâches répétitives : devis automatiques, relances clients, emails et tri des messages entrants. Vous restez concentré sur votre métier, l'IA gère le reste.",
+    features: ['Devis automatiques', 'Relances clients', 'Emails automatisés', 'Tri des messages', 'Mise en place en 1 semaine'],
     price: '749 $CAD',
     period: 'Forfait unique',
     cta: 'Demander un devis',
@@ -100,9 +99,9 @@ const aiServices = [
   {
     icon: '🚀',
     title: 'Pack IA Complet',
-    subtitle: 'Tout votre système digital, réuni',
-    desc: 'Site + chatbot + automatisation + petit tableau de bord. Tout votre système digital, réuni et piloté depuis un seul endroit.',
-    features: ['Site web complet', 'Chatbot WhatsApp IA', 'Automatisation complète', 'Petit tableau de bord'],
+    subtitle: 'Site + IA, tout-en-un',
+    desc: "Le pack le plus complet : site web, chatbot WhatsApp IA, automatisation (devis, relances, emails) et petit tableau de bord pour suivre vos demandes. À ne pas confondre avec « Présence en ligne complète » (site + Google Business + réseaux sociaux, sans automatisation). Forfait unique.",
+    features: ['Site web complet', 'Chatbot WhatsApp IA', 'Automatisation complète', 'Tableau de bord', 'Formation incluse'],
     price: '1 190 $CAD',
     period: 'Forfait unique',
     cta: 'Demander un devis',
@@ -123,22 +122,31 @@ export default function ServicesPage() {
         </p>
       </section>
 
-      {/* Services Detail */}
+      {/* Services IA */}
       <section style={{ padding: '20px 5% 60px' }}>
+        <div style={{ textAlign: 'center', marginBottom: '40px' }}>
+          <div className="section-tag">Services IA</div>
+          <h2 style={{ fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 800, letterSpacing: '-1px', lineHeight: 1.1, marginBottom: '12px' }}>
+            L'IA au service de <span style={{ color: '#60a5fa' }}>votre PME</span>
+          </h2>
+          <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto' }}>
+            Un assistant qui répond à vos clients jour et nuit, des tâches répétitives automatisées, et un tableau de bord pour suivre vos résultats. Prix affichés en dollars canadiens ($CAD).
+          </p>
+        </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-          {services.map((s) => (
+          {aiServices.map((s) => (
             <div
               key={s.title}
               className="service-card card-pad"
               style={{
                 background: 'var(--dark2)',
-                border: '1px solid rgba(255,255,255,0.07)',
+                border: '1px solid rgba(20,93,161,0.3)',
                 borderRadius: '20px',
                 padding: '36px',
                 transition: 'border-color 0.2s',
               }}
               onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.4)')}
-              onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)')}
+              onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.3)')}
             >
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '16px' }}>
@@ -171,32 +179,22 @@ export default function ServicesPage() {
         </div>
       </section>
 
-
-      {/* Offres IA */}
-      <section style={{ padding: '0 5% 60px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-          <div className="section-tag">Offres IA</div>
-          <h2 style={{ fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 800, letterSpacing: '-1px', lineHeight: 1.1, marginBottom: '12px' }}>
-            L'IA au service de <span style={{ color: '#60a5fa' }}>votre business</span>
-          </h2>
-          <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto' }}>
-            Des outils d'intelligence artificielle concrets : ils répondent à vos clients, automatisent vos tâches et vous font gagner du temps, 24 h/24. Prix affichés en dollars canadiens ($CAD). Paiement : virement Interac ou bancaire au Canada, Mobile Money en Afrique — 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
-          </p>
-        </div>
+      {/* Services Detail */}
+      <section style={{ padding: '20px 5% 60px' }}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-          {aiServices.map((s) => (
+          {services.map((s) => (
             <div
               key={s.title}
               className="service-card card-pad"
               style={{
                 background: 'var(--dark2)',
-                border: '1px solid rgba(20,93,161,0.35)',
+                border: '1px solid rgba(255,255,255,0.07)',
                 borderRadius: '20px',
                 padding: '36px',
                 transition: 'border-color 0.2s',
               }}
               onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.4)')}
-              onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.35)')}
+              onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)')}
             >
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '16px' }}>

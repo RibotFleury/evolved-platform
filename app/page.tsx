@@ -12,11 +12,10 @@ const services = [
   { icon: '🛡️', title: 'Maintenance mensuelle', desc: "Mises à jour, sécurité, sauvegardes et modifications mineures. Essentiel : 60 $CAD/mois. Pro : 119 $CAD/mois, avec chatbot IA et 2 articles SEO.", price: '60 $CAD/mois' },
 ]
 
-
-const aiOffers = [
-  { icon: '🤖', title: 'Chatbot WhatsApp IA', desc: 'Un assistant IA qui répond à vos clients 24 h/24, 7 j/7 : il donne vos prix et vos horaires, et prend les rendez-vous. Vous ne manquez plus aucune demande.', price: '499 $CAD', extra: '+ 69 $CAD/mois' },
-  { icon: '⚙️', title: 'Automatisation IA', desc: 'Devis, relances clients, emails et tri des messages automatisés. Vos tâches répétitives tournent seules, vous gagnez du temps chaque jour.', price: '749 $CAD', extra: 'Forfait unique' },
-  { icon: '🚀', title: 'Pack IA Complet', desc: 'Site + chatbot + automatisation + petit tableau de bord. Tout votre système digital, réuni et piloté depuis un seul endroit.', price: '1 190 $CAD', extra: 'Forfait unique' },
+const aiServices = [
+  { icon: '🤖', title: 'Chatbot WhatsApp IA', desc: "Un assistant IA qui répond à vos clients 24 h/24 sur WhatsApp : prix, horaires, rendez-vous, et transfert vers vous quand c'est nécessaire.", price: '499 $CAD + 69 $CAD/mois' },
+  { icon: '⚙️', title: 'Automatisation IA', desc: "Devis automatiques, relances clients, emails et tri des messages : l'IA s'occupe des tâches répétitives pour vous faire gagner du temps.", price: '749 $CAD' },
+  { icon: '🚀', title: 'Pack IA Complet', desc: "Site web + chatbot WhatsApp IA + automatisation + petit tableau de bord. À ne pas confondre avec « Présence en ligne complète » (site + Google Business + réseaux sociaux, sans automatisation).", price: '1 190 $CAD' },
 ]
 
 const whyItems = [
@@ -110,32 +109,31 @@ export default function HomePage() {
         </div>
       </section>
 
-
-      {/* OFFRES IA */}
+      {/* SERVICES IA */}
       <section style={{ padding: '0 5% 80px' }}>
         <div style={{ textAlign: 'center', marginBottom: '52px' }}>
-          <div className="section-tag">Offres IA</div>
+          <div className="section-tag">Services IA</div>
           <h2 style={{ fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 800, letterSpacing: '-1px', lineHeight: 1.1, marginBottom: '12px' }}>
-            L'IA au service de <span style={{ color: '#60a5fa' }}>votre business</span>
+            L'IA au service de <span style={{ color: '#60a5fa' }}>votre PME</span>
           </h2>
           <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto' }}>
-            Des outils d'intelligence artificielle concrets : ils répondent à vos clients, automatisent vos tâches et vous font gagner du temps, 24 h/24.
+            Un assistant qui répond à vos clients jour et nuit, des tâches répétitives automatisées, et un tableau de bord pour suivre vos résultats.
           </p>
         </div>
 
         <div className="grid-cards">
-          {aiOffers.map((o) => (
-            <div key={o.title} className="card-hover" style={{ background: 'var(--dark2)', border: '1px solid rgba(20,93,161,0.35)', borderRadius: '16px', padding: '28px', cursor: 'pointer' }}>
-              <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(20,93,161,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '18px', fontSize: '22px' }}>{o.icon}</div>
-              <h3 style={{ fontSize: '16px', fontWeight: 700, marginBottom: '8px', color: 'var(--white)' }}>{o.title}</h3>
-              <p style={{ fontSize: '13px', color: 'var(--gray)', lineHeight: 1.7 }}>{o.desc}</p>
-              <p style={{ marginTop: '16px', paddingTop: '16px', borderTop: '1px solid rgba(255,255,255,0.06)', fontSize: '12px', color: '#60a5fa', fontWeight: 600 }}>{o.price} · {o.extra}</p>
+          {aiServices.map((s) => (
+            <div key={s.title} className="card-hover" style={{ background: 'var(--dark2)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '16px', padding: '28px', cursor: 'pointer' }}>
+              <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(20,93,161,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '18px', fontSize: '22px' }}>{s.icon}</div>
+              <h3 style={{ fontSize: '16px', fontWeight: 700, marginBottom: '8px', color: 'var(--white)' }}>{s.title}</h3>
+              <p style={{ fontSize: '13px', color: 'var(--gray)', lineHeight: 1.7 }}>{s.desc}</p>
+              <p style={{ marginTop: '16px', paddingTop: '16px', borderTop: '1px solid rgba(255,255,255,0.06)', fontSize: '12px', color: '#60a5fa', fontWeight: 600 }}>{s.price}</p>
             </div>
           ))}
         </div>
 
         <div style={{ textAlign: 'center', marginTop: '36px' }}>
-          <a href="https://wa.me/15147545622" target="_blank" rel="noopener noreferrer" className="btn-primary">Parler d'IA sur WhatsApp — +1 514 754-5622</a>
+          <Link href="/services" className="btn-primary">Voir les services IA en détail →</Link>
           <p style={{ fontSize: '13px', color: 'var(--gray)', marginTop: '20px', lineHeight: 1.7 }}>
             Prix affichés en dollars canadiens ($CAD). Paiement : virement Interac ou bancaire au Canada, Mobile Money en Afrique — 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
           </p>
