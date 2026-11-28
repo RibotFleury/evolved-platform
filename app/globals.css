@@ -28,11 +28,31 @@ html {
   scroll-behavior: smooth;
 }
 
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   font-family: 'Montserrat', sans-serif;
   background: var(--dark);
   color: var(--light);
   overflow-x: hidden;
+}
+
+main {
+  min-width: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img, svg, video {
+  max-width: 100%;
+  height: auto;
+}
+
+a, p, h1, h2, h3, h4, span {
+  overflow-wrap: break-word;
 }
 
 /* Scrollbar */
@@ -204,4 +224,155 @@ body {
 
 .btn-sm:hover {
   background: var(--blue-light);
+}
+
+/* ---------- Responsive : mise en page adaptative ---------- */
+.btn-primary, .btn-outline {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.45;
+}
+
+/* Grille 2 colonnes -> 1 colonne sur mobile */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 52px;
+  align-items: center;
+}
+
+/* Cartes : 1 colonne sur mobile, plusieurs sur grand écran */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 20px;
+}
+
+.grid-cards-wide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 28px;
+}
+
+/* Carte service : contenu + prix côte à côte sur desktop, empilés sur mobile */
+.service-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: start;
+}
+
+.service-price {
+  text-align: right;
+  min-width: 160px;
+}
+
+.service-price-value {
+  font-size: clamp(19px, 5.5vw, 28px);
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: -1px;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+/* Statistiques du hero */
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  flex-wrap: wrap;
+}
+
+/* Pied de page */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Navigation mobile */
+.nav-desktop {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.nav-burger {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--white);
+  font-size: 22px;
+  line-height: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.nav-mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .service-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .service-price {
+    text-align: left;
+    min-width: 0;
+  }
+
+  .hero-stats {
+    gap: 24px;
+    margin-top: 40px;
+    padding-top: 28px;
+  }
+
+  /* Cartes et blocs d'appel : moins de marge interne sur mobile */
+  .card-pad {
+    padding: 24px !important;
+  }
+
+  .cta-box {
+    padding: 40px 20px !important;
+  }
+
+  /* Navigation : liens cachés, burger affiché, menu déroulant */
+  .nav-desktop {
+    display: none;
+  }
+
+  .nav-burger {
+    display: block;
+  }
+
+  .nav-mobile-menu.open {
+    display: flex;
+  }
 }

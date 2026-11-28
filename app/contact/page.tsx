@@ -51,9 +51,9 @@ export default function ContactPage() {
       </section>
 
       <section style={{ padding: '20px 5% 80px' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '52px', alignItems: 'start' }}>
+        <div className="grid-2" style={{ alignItems: 'start' }}>
 
-          <div style={{ background: 'var(--dark2)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '20px', padding: '36px' }}>
+          <div className="card-pad" style={{ background: 'var(--dark2)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '20px', padding: '36px' }}>
             {submitted && (
               <div style={{ background: 'rgba(20,93,161,0.2)', border: '1px solid rgba(20,93,161,0.4)', borderRadius: '10px', padding: '14px 16px', marginBottom: '20px', fontSize: '14px', color: '#60a5fa', fontWeight: 600 }}>
                 ✅ Message envoyé ! Nous vous répondons sous 24h.

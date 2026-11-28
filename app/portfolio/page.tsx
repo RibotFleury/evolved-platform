@@ -58,7 +58,7 @@ export default function PortfolioPage() {
 
       {/* Projects Grid */}
       <section style={{ padding: '20px 5% 80px' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '28px' }}>
+        <div className="grid-cards-wide">
           {projects.map((p) => (
             <a
               key={p.title}

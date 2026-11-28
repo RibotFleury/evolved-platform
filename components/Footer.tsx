@@ -7,12 +7,7 @@ export default function Footer() {
       borderTop: '1px solid rgba(255,255,255,0.07)',
       padding: '48px 5% 32px',
     }}>
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: '2fr 1fr 1fr',
-        gap: '40px',
-        marginBottom: '40px',
-      }}>
+      <div className="footer-grid">
         <div>
           <Link href="/" style={{ fontSize: '20px', fontWeight: 800, color: 'var(--white)', textDecoration: 'none', display: 'block', marginBottom: '12px' }}>
             Evolve<span style={{ color: 'var(--orange)' }}>D</span>
@@ -52,12 +47,9 @@ export default function Footer() {
         </div>
       </div>
 
-      <div style={{
+      <div className="footer-bottom" style={{
         borderTop: '1px solid rgba(255,255,255,0.06)',
         paddingTop: '24px',
-        display: 'flex',
-        justifyContent: 'space-between',
-        alignItems: 'center',
       }}>
         <p style={{ fontSize: '12px', color: 'var(--gray)' }}>
           © {new Date().getFullYear()} EvolveD. Tous droits réservés. Laval, Canada.

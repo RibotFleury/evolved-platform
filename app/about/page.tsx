@@ -18,7 +18,7 @@ export default function AboutPage() {
     <>
       {/* Hero */}
       <section style={{ padding: '120px 5% 60px' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '60px', alignItems: 'center' }}>
+        <div className="grid-2">
           <div>
             <div className="section-tag">Notre histoire</div>
             <h1 style={{ fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 800, letterSpacing: '-1px', lineHeight: 1.15, marginBottom: '20px' }}>
@@ -36,7 +36,7 @@ export default function AboutPage() {
             <Link href="/contact" className="btn-primary">Travaillons ensemble</Link>
           </div>
 
-          <div style={{ background: 'var(--dark2)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '20px', padding: '36px' }}>
+          <div className="card-pad" style={{ background: 'var(--dark2)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '20px', padding: '36px' }}>
             <p style={{ fontSize: '13px', color: 'var(--gray)', marginBottom: '24px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px' }}>
               Notre mission
             </p>
@@ -53,7 +53,7 @@ export default function AboutPage() {
               {[
                 { num: '4+', label: 'Projets livrés' },
                 { num: '2', label: 'Marchés servis' },
-                { num: '5', label: 'Services offerts' },
+                { num: '7', label: 'Offres' },
                 { num: '100%', label: 'Clients satisfaits' },
               ].map((s) => (
                 <div key={s.label} style={{ background: 'rgba(20,93,161,0.1)', borderRadius: '10px', padding: '16px' }}>
@@ -74,7 +74,7 @@ export default function AboutPage() {
             Ce qui nous guide
           </h2>
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
+        <div className="grid-cards">
           {values.map((v) => (
             <div key={v.title} style={{ background: 'var(--dark2)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '14px', padding: '24px' }}>
               <div style={{ fontSize: '28px', marginBottom: '12px' }}>{v.icon}</div>
@@ -87,7 +87,7 @@ export default function AboutPage() {
 
       {/* CTA */}
       <section style={{ padding: '0 5% 80px' }}>
-        <div style={{ background: 'linear-gradient(135deg,var(--blue-dark) 0%,var(--dark2) 100%)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '24px', padding: '64px 5%', textAlign: 'center' }}>
+        <div className="cta-box" style={{ background: 'linear-gradient(135deg,var(--blue-dark) 0%,var(--dark2) 100%)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '24px', padding: '64px 5%', textAlign: 'center' }}>
           <h2 style={{ fontSize: 'clamp(24px,3vw,40px)', fontWeight: 800, marginBottom: '14px', letterSpacing: '-1px' }}>
             Prêt à bâtir quelque chose de solide ?
           </h2>

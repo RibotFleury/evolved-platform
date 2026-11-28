@@ -35,12 +35,12 @@ export default function HomePage() {
         <div className="hero-grid" />
 
         <div style={{ position: 'relative', zIndex: 2, maxWidth: '680px' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(20,93,161,0.15)', border: '1px solid rgba(20,93,161,0.4)', borderRadius: '100px', padding: '6px 16px', marginBottom: '28px', fontSize: '12px', fontWeight: 600, color: '#60a5fa', letterSpacing: '1px', textTransform: 'uppercase' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', maxWidth: '100%', background: 'rgba(20,93,161,0.15)', border: '1px solid rgba(20,93,161,0.4)', borderRadius: '100px', padding: '6px 16px', marginBottom: '28px', fontSize: '12px', fontWeight: 600, color: '#60a5fa', letterSpacing: '1px', textTransform: 'uppercase' }}>
             <span className="animate-pulse-dot" style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#60a5fa', display: 'inline-block' }} />
             Agence digitale · Cameroun & Afrique francophone — basée à Montréal
           </div>
 
-          <h1 style={{ fontSize: 'clamp(40px,5vw,68px)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-2px', marginBottom: '20px' }}>
+          <h1 style={{ fontSize: 'clamp(32px,8vw,68px)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-2px', marginBottom: '20px' }}>
             Votre site prend vos réservations et vos devis sur WhatsApp, 24 h/24.<br />
             <span style={{ color: 'var(--orange)' }}>Livré en 7 jours.</span>
           </h1>
@@ -54,11 +54,11 @@ export default function HomePage() {
             <Link href="/services" className="btn-outline">Découvrir nos services</Link>
           </div>
 
-          <div style={{ display: 'flex', gap: '40px', marginTop: '56px', paddingTop: '40px', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+          <div className="hero-stats">
             {[
               { num: '4+', label: 'Projets livrés' },
               { num: '100%', label: 'Clients satisfaits' },
-              { num: '5★', label: 'Services offerts' },
+              { num: '7', label: 'Offres' },
             ].map((s) => (
               <div key={s.label}>
                 <div style={{ fontSize: '32px', fontWeight: 800, color: 'var(--white)', letterSpacing: '-1px' }}>
@@ -84,7 +84,7 @@ export default function HomePage() {
           </p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
+        <div className="grid-cards">
           {services.map((s) => (
             <div key={s.title} className="card-hover" style={{ background: 'var(--dark2)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '16px', padding: '28px', cursor: 'pointer' }}>
               <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(20,93,161,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '18px', fontSize: '22px' }}>{s.icon}</div>
@@ -106,7 +106,7 @@ export default function HomePage() {
 
       {/* WHY US */}
       <section style={{ padding: '0 5% 80px' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '52px', alignItems: 'center' }}>
+        <div className="grid-2">
           <div>
             <div className="section-tag">Pourquoi EvolveD</div>
             <h2 style={{ fontSize: 'clamp(28px,3.5vw,40px)', fontWeight: 800, letterSpacing: '-1px', lineHeight: 1.1, marginBottom: '16px' }}>
@@ -142,7 +142,7 @@ export default function HomePage() {
           </h2>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
+        <div className="grid-cards">
           {portfolioPrev.map((p) => (
             <a
               key={p.title}
@@ -171,7 +171,7 @@ export default function HomePage() {
 
       {/* CTA */}
       <section style={{ padding: '0 5% 90px' }}>
-        <div style={{ background: 'linear-gradient(135deg,var(--blue-dark) 0%,var(--dark2) 100%)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '24px', padding: '64px 5%', textAlign: 'center' }}>
+        <div className="cta-box" style={{ background: 'linear-gradient(135deg,var(--blue-dark) 0%,var(--dark2) 100%)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '24px', padding: '64px 5%', textAlign: 'center' }}>
           <div className="section-tag" style={{ marginBottom: '20px' }}>Prêt à démarrer ?</div>
           <h2 style={{ fontSize: 'clamp(28px,4vw,48px)', fontWeight: 800, marginBottom: '14px', letterSpacing: '-1px' }}>
             Votre projet commence<br />avec une conversation WhatsApp

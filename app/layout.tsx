@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -7,6 +7,11 @@ import Footer from '@/components/Footer'
 // next/font/google : le chargement au build échouait de façon intermittente
 // sur Vercel (TypeError dans le loader next/font). Le navigateur charge la
 // police à l'exécution, le rendu reste identique.
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+}
 
 export const metadata: Metadata = {
   title: 'EvolveD — Build trust. Drive growth.',

@@ -95,15 +95,12 @@ export default function ServicesPage() {
           {services.map((s) => (
             <div
               key={s.title}
+              className="service-card card-pad"
               style={{
                 background: 'var(--dark2)',
                 border: '1px solid rgba(255,255,255,0.07)',
                 borderRadius: '20px',
                 padding: '36px',
-                display: 'grid',
-                gridTemplateColumns: '1fr auto',
-                gap: '24px',
-                alignItems: 'start',
                 transition: 'border-color 0.2s',
               }}
               onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.4)')}
@@ -129,9 +126,9 @@ export default function ServicesPage() {
                 </div>
               </div>
 
-              <div style={{ textAlign: 'right', minWidth: '160px' }}>
+              <div className="service-price">
                 <p style={{ fontSize: '11px', color: 'var(--gray)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '4px' }}>À partir de</p>
-                <p style={{ fontSize: '28px', fontWeight: 800, color: 'var(--white)', letterSpacing: '-1px' }}>{s.price}</p>
+                <p className="service-price-value">{s.price}</p>
                 <p style={{ fontSize: '12px', color: 'var(--gray)', marginBottom: '16px' }}>{s.period}</p>
                 <Link href="/contact" className="btn-sm">{s.cta}</Link>
               </div>
@@ -142,7 +139,7 @@ export default function ServicesPage() {
 
       {/* CTA */}
       <section style={{ padding: '0 5% 80px' }}>
-        <div style={{ background: 'linear-gradient(135deg,var(--blue-dark) 0%,var(--dark2) 100%)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '24px', padding: '64px 5%', textAlign: 'center' }}>
+        <div className="cta-box" style={{ background: 'linear-gradient(135deg,var(--blue-dark) 0%,var(--dark2) 100%)', border: '1px solid rgba(20,93,161,0.3)', borderRadius: '24px', padding: '64px 5%', textAlign: 'center' }}>
           <h2 style={{ fontSize: 'clamp(24px,3vw,40px)', fontWeight: 800, marginBottom: '14px', letterSpacing: '-1px' }}>
             Vous ne savez pas quel service choisir ?
           </h2>
