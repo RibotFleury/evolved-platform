@@ -75,6 +75,40 @@ const services = [
   },
 ]
 
+
+const aiServices = [
+  {
+    icon: '🤖',
+    title: 'Chatbot WhatsApp IA',
+    subtitle: 'Vos clients répondus 24 h/24, 7 j/7',
+    desc: 'Un assistant IA qui répond à vos clients jour et nuit : il donne vos prix et vos horaires, et prend les rendez-vous. Vous ne manquez plus aucune demande, même quand vous dormez.',
+    features: ['Réponses 24 h/24, 7 j/7', 'Prix et horaires donnés aux clients', 'Prise de rendez-vous', 'Entraîné sur vos services'],
+    price: '499 $CAD',
+    period: '+ 69 $CAD/mois',
+    cta: 'Demander un devis',
+  },
+  {
+    icon: '⚙️',
+    title: 'Automatisation IA',
+    subtitle: 'Vos tâches répétitives, en pilote automatique',
+    desc: 'Devis, relances clients, emails et tri des messages automatisés. Vos tâches répétitives tournent seules, vous gagnez du temps chaque jour.',
+    features: ['Devis automatisés', 'Relances clients automatiques', 'Emails automatisés', 'Tri des messages'],
+    price: '749 $CAD',
+    period: 'Forfait unique',
+    cta: 'Demander un devis',
+  },
+  {
+    icon: '🚀',
+    title: 'Pack IA Complet',
+    subtitle: 'Tout votre système digital, réuni',
+    desc: 'Site + chatbot + automatisation + petit tableau de bord. Tout votre système digital, réuni et piloté depuis un seul endroit.',
+    features: ['Site web complet', 'Chatbot WhatsApp IA', 'Automatisation complète', 'Petit tableau de bord'],
+    price: '1 190 $CAD',
+    period: 'Forfait unique',
+    cta: 'Demander un devis',
+  },
+]
+
 export default function ServicesPage() {
   return (
     <>
@@ -105,6 +139,64 @@ export default function ServicesPage() {
               }}
               onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.4)')}
               onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)')}
+            >
+              <div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '16px' }}>
+                  <div style={{ width: '52px', height: '52px', borderRadius: '14px', background: 'rgba(20,93,161,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '24px', flexShrink: 0 }}>
+                    {s.icon}
+                  </div>
+                  <div>
+                    <h2 style={{ fontSize: '20px', fontWeight: 800, letterSpacing: '-0.3px' }}>{s.title}</h2>
+                    <p style={{ fontSize: '13px', color: '#60a5fa', fontWeight: 600 }}>{s.subtitle}</p>
+                  </div>
+                </div>
+                <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.75, marginBottom: '20px' }}>{s.desc}</p>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                  {s.features.map((f) => (
+                    <span key={f} style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '100px', padding: '5px 12px', fontSize: '12px', color: 'var(--gray2)', fontWeight: 500 }}>
+                      {f}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="service-price">
+                <p style={{ fontSize: '11px', color: 'var(--gray)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '4px' }}>À partir de</p>
+                <p className="service-price-value">{s.price}</p>
+                <p style={{ fontSize: '12px', color: 'var(--gray)', marginBottom: '16px' }}>{s.period}</p>
+                <Link href="/contact" className="btn-sm">{s.cta}</Link>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+
+      {/* Offres IA */}
+      <section style={{ padding: '0 5% 60px' }}>
+        <div style={{ textAlign: 'center', marginBottom: '40px' }}>
+          <div className="section-tag">Offres IA</div>
+          <h2 style={{ fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 800, letterSpacing: '-1px', lineHeight: 1.1, marginBottom: '12px' }}>
+            L'IA au service de <span style={{ color: '#60a5fa' }}>votre business</span>
+          </h2>
+          <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto' }}>
+            Des outils d'intelligence artificielle concrets : ils répondent à vos clients, automatisent vos tâches et vous font gagner du temps, 24 h/24. Prix affichés en dollars canadiens ($CAD). Paiement : virement Interac ou bancaire au Canada, Mobile Money en Afrique — 50 % à la commande, 50 % à la livraison. Support de 30 jours inclus après la livraison.
+          </p>
+        </div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+          {aiServices.map((s) => (
+            <div
+              key={s.title}
+              className="service-card card-pad"
+              style={{
+                background: 'var(--dark2)',
+                border: '1px solid rgba(20,93,161,0.35)',
+                borderRadius: '20px',
+                padding: '36px',
+                transition: 'border-color 0.2s',
+              }}
+              onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.4)')}
+              onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(20,93,161,0.35)')}
             >
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '16px' }}>
