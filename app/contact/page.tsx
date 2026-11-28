@@ -46,7 +46,7 @@ export default function ContactPage() {
           Parlons de <span style={{ color: '#60a5fa' }}>votre projet</span>
         </h1>
         <p style={{ fontSize: '16px', color: 'var(--gray)', lineHeight: 1.7, maxWidth: '520px', margin: '0 auto' }}>
-          Première consultation gratuite. Réponse sous 24h (jours ouvrables).
+          Première consultation gratuite. Réponse sous 24h (jours ouvrables). Paiement par Mobile Money : 50 % à la commande, 50 % à la livraison.
         </p>
       </section>
 
@@ -85,11 +85,12 @@ export default function ContactPage() {
               <label style={{ display: 'block', fontSize: '12px', fontWeight: 700, color: 'var(--gray2)', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '8px' }}>Service souhaité</label>
               <select name="service" value={form.service} onChange={handleChange} className="form-input">
                 <option value="">— Choisissez un service —</option>
-                <option>Création de site web</option>
-                <option>Refonte de site existant</option>
-                <option>Présence en ligne complète</option>
-                <option>Maintenance mensuelle</option>
-                <option>Landing page rapide</option>
+                <option>Landing page rapide — 200 $US · 120 000 FCFA</option>
+                <option>Démarrage — Site vitrine — 250 $US · 150 000 FCFA</option>
+                <option>Croissance — Site + chatbot WhatsApp IA — 584 $US · 350 000 FCFA</option>
+                <option>Refonte de site existant — 417 $US · 250 000 FCFA</option>
+                <option>Présence en ligne complète — 834 $US · 500 000 FCFA</option>
+                <option>Maintenance mensuelle — dès 42 $US · 25 000 FCFA/mois</option>
                 <option>Je ne sais pas encore</option>
               </select>
             </div>
@@ -98,10 +99,10 @@ export default function ContactPage() {
               <label style={{ display: 'block', fontSize: '12px', fontWeight: 700, color: 'var(--gray2)', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '8px' }}>Budget approximatif</label>
               <select name="budget" value={form.budget} onChange={handleChange} className="form-input">
                 <option value="">— Sélectionner —</option>
-                <option>Moins de 500 $</option>
-                <option>500 $ – 1 000 $</option>
-                <option>1 000 $ – 2 500 $</option>
-                <option>2 500 $ +</option>
+                <option>Moins de 150 000 FCFA (250 $US)</option>
+                <option>150 000 – 350 000 FCFA (250 – 584 $US)</option>
+                <option>350 000 – 500 000 FCFA (584 – 834 $US)</option>
+                <option>500 000 FCFA + (834 $US +)</option>
               </select>
             </div>
 
@@ -125,6 +126,7 @@ export default function ContactPage() {
               <p style={{ fontSize: '14px', fontWeight: 700, marginBottom: '20px' }}>📍 Où nous trouver</p>
 
               {[
+                { icon: '💬', label: 'WhatsApp', val: '+1 514 754-5622' },
                 { icon: '📧', label: 'Email', val: 'contact@evolvedcanada.ca' },
                 { icon: '📍', label: 'Localisation', val: 'Laval, Québec, Canada' },
                 { icon: '⏱️', label: 'Délai de réponse', val: 'Sous 24h (jours ouvrables)' },

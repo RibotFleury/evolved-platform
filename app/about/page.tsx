@@ -25,7 +25,7 @@ export default function AboutPage() {
               Une agence née de la conviction que la technologie transforme les destins
             </h1>
             <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.8, marginBottom: '16px' }}>
-              EvolveD est une agence digitale basée à Montréal, fondée avec une mission claire : aider les entrepreneurs et les PME à bâtir une présence en ligne qui inspire confiance et génère de la croissance.
+              EvolveD est une agence digitale basée à Montréal, fondée avec une mission claire : aider les entrepreneurs et les PME — d'abord au Cameroun et en Afrique francophone — à bâtir une présence en ligne qui inspire confiance et génère de la croissance.
             </p>
             <p style={{ fontSize: '14px', color: 'var(--gray)', lineHeight: 1.8, marginBottom: '16px' }}>
               Nous croyons que chaque entreprise, qu'elle soit à Montréal ou à Douala, mérite des outils digitaux professionnels qui la positionnent à sa juste valeur sur le marché.

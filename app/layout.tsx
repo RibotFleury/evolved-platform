@@ -13,12 +13,12 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: 'EvolveD — Build trust. Drive growth.',
-  description: 'Agence digitale basée à Montréal. Création de sites web professionnels pour PME et entrepreneurs. Solutions sur mesure pour bâtir votre crédibilité en ligne.',
-  keywords: ['agence digitale', 'création site web', 'Montréal', 'PME', 'Next.js', 'web design'],
+  description: 'Agence digitale pour les PME de services au Cameroun et en Afrique francophone — Douala, Yaoundé, Bafoussam. Des sites qui prennent vos réservations et vos devis sur WhatsApp, 24 h/24, livrés en 7 jours. Prix en $US et en FCFA, paiement Mobile Money.',
+  keywords: ['agence digitale', 'création site web', 'Cameroun', 'Afrique francophone', 'Douala', 'Yaoundé', 'PME', 'WhatsApp', 'chatbot IA', 'Next.js', 'web design'],
   authors: [{ name: 'EvolveD' }],
   openGraph: {
-    title: 'EvolveD — Build trust. Drive growth.',
-    description: 'Agence digitale basée à Montréal spécialisée dans la création de sites web professionnels.',
+    title: 'EvolveD — Votre site prend vos réservations et vos devis sur WhatsApp, 24 h/24.',
+    description: 'Agence digitale pour les PME de services au Cameroun et en Afrique francophone. Sites livrés en 7 jours, prix en $US et en FCFA.',
     type: 'website',
   },
 }
